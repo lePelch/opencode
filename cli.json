@@ -9,11 +9,12 @@
     "sidebar": "auto",
     "terminal": true,
     "scrollbar": true,
-    "thinking": "hide",
+    "thinking": "show",
     "markdown": "rendered",
     "grouping": "auto",
     "image_preview": false,
-    "permissions": "prompt"
+    "permissions": "prompt",
+    "verbosity": "high"
   },
   "tabs": {
     "enabled": true,
